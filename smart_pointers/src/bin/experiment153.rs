@@ -33,4 +33,7 @@ fn main() {
 
     let e = Example(0);
     drop(e);
+
+    let mut s = String::new();
+    drop(s);
 }
