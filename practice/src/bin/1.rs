@@ -45,7 +45,7 @@ fn classify<'a>(input: &'a str) -> Type<'a> {
         // Type::String(input.to_string())
 
         // Lifetime basically states how long a reference is guaranteed to remain valid
-        // The function may end but the returned reference an remain valid long after
+        // The function may end but the returned reference can remain valid long after
         // If a reference could outlive its referenced data, the program is rejected
         Type::String(input.trim())
     }
